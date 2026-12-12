@@ -12,7 +12,7 @@ Data & Software Engineer building reliable ETL/ELT pipelines, lakehouse architec
 
 ## Core Stack
 
-- **Languages:** Python, SQL, TypeScript, Bash
+- **Languages:** Python, SQL, Bash
 - **Data & Storage:** PostgreSQL, DuckDB, Apache Parquet, PyArrow, pandas, NumPy, SQLAlchemy
 - **Orchestration & Quality:** Prefect, Pandera, pytest, Ruff, GitHub Actions
 - **ML & Serving:** scikit-learn, XGBoost, LightGBM, FastAPI, Pydantic, Streamlit
