@@ -1,6 +1,6 @@
 # Ahmed Sameh
 
-**Data & ML Engineer** · Cairo, Egypt · [LinkedIn](https://www.linkedin.com/in/ahmed-sameh-283927414) · [GitHub](https://github.com/abosameh522)
+**Data Engineer** · Cairo, Egypt · [LinkedIn](https://www.linkedin.com/in/ahmed-sameh-283927414) · [GitHub](https://github.com/abosameh522)
 
 Building reliable ETL/ELT pipelines, Parquet/DuckDB lakehouses, PostgreSQL star-schema warehouses, and production machine learning systems. Focused on schema contracts, idempotent loading, leakage-free temporal/grouped validation, probability calibration, and reproducible Dockerized infrastructure.
 
