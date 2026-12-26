@@ -8,15 +8,14 @@ Data Engineer focused on building reliable batch and streaming pipelines, CDC la
 
 - **[fintech-cdc-lakehouse](https://github.com/abosameh522/fintech-cdc-lakehouse)** — Real-time FinTech CDC lakehouse (`PostgreSQL WAL -> Debezium -> Kafka KRaft -> PySpark -> Apache Iceberg -> dbt-duckdb`) with exact `Decimal(18,4)` reconciliation (`0.0000` variance) and live `SIGKILL` crash-recovery tests.
 - **[delta-crop-monitoring-system](https://github.com/abosameh522/delta-crop-monitoring-system)** — Medallion lakehouse (`Bronze -> Silver -> Gold`) over 84.2M+ Sentinel-2 and Open-Meteo rows using Parquet, DuckDB, Pandera, and Prefect, with automated schema/aggregate quality gates and 235 tests.
-- **[ecommerce-data-pipeline](https://github.com/abosameh522/ecommerce-data-pipeline)** — Idempotent PostgreSQL 16 star-schema ETL using `COPY` staging upserts (`34.5K rows/s`), Parquet quarantine handling, and `EXPLAIN ANALYZE` query-plan indexing (up to `535x` lookup speedup).
-- **[gdg-cic-data-science-track](https://github.com/abosameh522/gdg-cic-data-science-track)** — Multi-city 30-year climate lakehouse (`273,950` ERA5/MERRA-2 rows across 25 cities) using Hive-partitioned Parquet and DuckDB SQL, running `2.11x` faster with `28.9%` lower peak memory than Pandas.
+- **[ecommerce-data-pipeline](https://github.com/abosameh522/ecommerce-data-pipeline)** — Batch ELT warehouse (`Airflow -> PostgreSQL 16 -> dbt Core`) over 450K+ Olist rows with monthly range partitioning (`1/25` pruning, up to `143.5x` speedup), SCD Type 2, `203` dbt tests (`0.00` variance), and live E2E backfill CI.
 
 ## Technical Skills
 
 - **Languages:** Python, SQL, Bash
 - **Streaming & Processing:** PySpark (Structured Streaming), Apache Kafka, Debezium, DuckDB
-- **Storage & Modeling:** Apache Iceberg, PostgreSQL, Apache Parquet, dbt (Star Schema / Medallion)
-- **Orchestration & Quality:** Prefect, Pandera, pytest, Financial & Data Reconciliation
+- **Storage & Modeling:** Apache Iceberg, PostgreSQL, Apache Parquet, dbt (Star Schema / SCD Type 2 / Medallion)
+- **Orchestration & Quality:** Apache Airflow, Prefect, Pandera, pytest, SQLFluff, Financial & Data Reconciliation
 - **Infrastructure & CI/CD:** Docker, Docker Compose, Linux, Git, GitHub Actions
 
 ## Engineering Focus
